@@ -29,5 +29,9 @@ h3 {
     text-decoration: none;
     font-weight: bold;
  }
- {
+ .HTML{
+    color: crimson;
+ }
+ .CSS{
+    color: deeppink;
  }
